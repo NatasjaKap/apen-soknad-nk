@@ -12,4 +12,4 @@ En personlig nettside som presenterer meg, fagene jeg har hatt og hva jeg kan bi
 
 1. Gå til repoet på GitHub → **Settings** → **Pages**
 2. Under *Build and deployment*: velg **Deploy from a branch**, branch `main`, mappe `/ (root)`
-3. Lagre. Etter et minutt eller to ligger siden på `https://<brukernavn>.github.io/<repo-navn>/`
+3. Lagre. Etter et minutt eller to ligger siden på `https://natasjakap.github.io/apen-soknad-nk/`
