@@ -1,0 +1,172 @@
+/* ====== Farger – endre her for å gi siden din egen stil ====== */
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --text: #1d1b19;
+  --muted: #6b655e;
+  --accent: #d9480f;
+  --accent-soft: #fff0e6;
+  --border: #e8e2d9;
+  --radius: 14px;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 17px;
+}
+
+h1, h2, h3 { font-family: "Fraunces", Georgia, serif; line-height: 1.15; }
+
+a { color: inherit; }
+
+/* ====== Navigasjon ====== */
+.nav {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem clamp(1rem, 5vw, 3rem);
+  background: rgba(250, 247, 242, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-logo { font-family: "Fraunces", serif; font-weight: 700; font-size: 1.3rem; text-decoration: none; }
+.nav ul { display: flex; gap: 1.5rem; list-style: none; align-items: center; }
+.nav a { text-decoration: none; font-size: 0.95rem; font-weight: 500; }
+.nav a:hover { color: var(--accent); }
+.nav-cta { background: var(--text); color: var(--bg) !important; padding: 0.45rem 1rem; border-radius: 999px; }
+
+/* ====== Hero ====== */
+.hero {
+  max-width: var(--max); margin: 0 auto;
+  padding: clamp(5rem, 14vh, 9rem) clamp(1rem, 5vw, 3rem) 5rem;
+}
+.eyebrow {
+  text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.8rem;
+  font-weight: 600; color: var(--accent); margin-bottom: 1rem;
+}
+.hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); margin-bottom: 1.5rem; }
+.accent { color: var(--accent); }
+.hero-lead { font-size: clamp(1.2rem, 2.4vw, 1.5rem); color: var(--muted); max-width: 40ch; }
+.rotator {
+  color: var(--text); font-weight: 600;
+  border-bottom: 3px solid var(--accent);
+  transition: opacity 0.3s;
+}
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2.5rem; }
+
+/* ====== Knapper ====== */
+.btn {
+  display: inline-block; padding: 0.8rem 1.5rem; border-radius: 999px;
+  text-decoration: none; font-weight: 600; transition: transform 0.15s, background 0.15s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-ghost { border: 1.5px solid var(--text); }
+.btn-ghost:hover { background: var(--text); color: var(--bg); }
+
+/* ====== Seksjoner ====== */
+.section { max-width: var(--max); margin: 0 auto; padding: 5rem clamp(1rem, 5vw, 3rem); }
+.section-title { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 1rem; }
+.section-title span {
+  font-family: "Inter", sans-serif; font-size: 0.9rem; color: var(--accent);
+  vertical-align: middle; margin-right: 0.6rem; font-weight: 600;
+}
+.section-lead { color: var(--muted); max-width: 60ch; margin-bottom: 2.5rem; }
+
+/* Om meg */
+.about { display: grid; grid-template-columns: 280px 1fr; gap: 3rem; align-items: start; margin-top: 2rem; }
+.about-photo {
+  aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden;
+  background: linear-gradient(135deg, var(--accent-soft), var(--border));
+  display: grid; place-items: center; color: var(--muted);
+}
+.about-photo img { width: 100%; height: 100%; object-fit: cover; }
+.about-text p { margin-bottom: 1rem; }
+.facts { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
+.facts li {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 0.9rem 1rem; font-size: 0.95rem;
+}
+.facts strong { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+/* Fag */
+.filters { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.filter {
+  font: inherit; font-size: 0.9rem; cursor: pointer;
+  padding: 0.4rem 1rem; border-radius: 999px;
+  border: 1.5px solid var(--border); background: var(--surface);
+}
+.filter.active, .filter:hover { border-color: var(--accent); color: var(--accent); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.5rem; transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.06); }
+.card.hidden { display: none; }
+.card-meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.4rem; }
+.card h3 { font-size: 1.3rem; margin-bottom: 0.6rem; }
+.card-takeaway {
+  margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--border); font-size: 0.95rem;
+}
+.card-takeaway strong { color: var(--accent); }
+
+/* Bidrag */
+.contrib { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.contrib-num {
+  font-family: "Fraunces", serif; font-size: 3rem; font-weight: 700;
+  color: var(--accent); line-height: 1; margin-bottom: 0.5rem;
+}
+.contrib-item h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+.contrib-item p { color: var(--muted); }
+
+.skills { margin-top: 3.5rem; }
+.skills h3 { font-size: 1.2rem; margin-bottom: 1rem; }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tags li { background: var(--accent-soft); color: var(--accent); padding: 0.35rem 0.9rem; border-radius: 999px; font-weight: 500; font-size: 0.9rem; }
+
+.quote {
+  margin-top: 4rem; padding: 2rem 2.5rem; border-left: 4px solid var(--accent);
+  background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0;
+  font-family: "Fraunces", serif; font-size: 1.35rem;
+}
+.quote cite { display: block; margin-top: 1rem; font-family: "Inter", sans-serif; font-size: 0.9rem; font-style: normal; color: var(--muted); }
+
+/* Kontakt */
+.contact {
+  text-align: center; background: var(--text); color: var(--bg);
+  border-radius: calc(var(--radius) * 2); margin-bottom: 4rem; max-width: calc(var(--max) - 4rem);
+}
+.contact h2 { font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 1rem; }
+.contact p { opacity: 0.75; max-width: 50ch; margin: 0 auto 2rem; }
+.contact-links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.contact .btn-ghost { border-color: var(--bg); }
+.contact .btn-ghost:hover { background: var(--bg); color: var(--text); }
+
+.footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.9rem; }
+
+/* ====== Animasjon ved scrolling ====== */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ====== Mobil ====== */
+@media (max-width: 760px) {
+  .nav ul li:not(:last-child) { display: none; }
+  .about { grid-template-columns: 1fr; }
+  .about-photo { max-width: 240px; }
+  .contrib { grid-template-columns: 1fr; }
+  .contact { margin-left: 1rem; margin-right: 1rem; }
+}

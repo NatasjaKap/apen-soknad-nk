@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Ditt navn] – Åpen søknad</title>
+  <meta name="description" content="En åpen søknad: hvem jeg er, hva jeg har lært og hva jeg kan bidra med.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="#top" class="nav-logo">[Initialer]</a>
+    <ul>
+      <li><a href="#om-meg">Om meg</a></li>
+      <li><a href="#fag">Fag</a></li>
+      <li><a href="#bidrag">Bidrag</a></li>
+      <li><a href="#kontakt" class="nav-cta">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <p class="eyebrow">Åpen søknad</p>
+    <h1>Hei, jeg er <span class="accent">[Ditt navn]</span>.</h1>
+    <p class="hero-lead">
+      Jeg ser etter en arbeidsplass der jeg kan
+      <span class="rotator" data-words='["løse ekte problemer","lære hver dag","skape verdi","bygge noe sammen med andre"]'>løse ekte problemer</span>.
+    </p>
+    <div class="hero-actions">
+      <a href="#bidrag" class="btn btn-primary">Hva kan jeg bidra med?</a>
+      <a href="#kontakt" class="btn btn-ghost">Ta kontakt</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ OM MEG ============ -->
+    <section id="om-meg" class="section reveal">
+      <h2 class="section-title"><span>01</span> Om meg</h2>
+      <div class="about">
+        <div class="about-photo" aria-hidden="true">
+          <!-- Bytt ut med: <img src="bilde.jpg" alt="Portrett av [Ditt navn]"> -->
+          <span>[Bilde]</span>
+        </div>
+        <div class="about-text">
+          <p>
+            [Skriv 2–3 setninger om hvem du er: utdanning, hvor du kommer fra,
+            hva som driver deg. Gjerne litt personlig – dette er det som skiller
+            deg fra en vanlig søknad.]
+          </p>
+          <p>
+            [Fortell hva slags jobb eller bransje du ser etter, og hvorfor.]
+          </p>
+          <ul class="facts">
+            <li><strong>Utdanning</strong> [Studium, skole, år]</li>
+            <li><strong>Bosted</strong> [By]</li>
+            <li><strong>Språk</strong> Norsk, engelsk</li>
+            <li><strong>Tilgjengelig</strong> [Fra dato]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAG ============ -->
+    <section id="fag" class="section reveal">
+      <h2 class="section-title"><span>02</span> Fagene jeg har hatt</h2>
+      <p class="section-lead">Ikke bare en liste med emnekoder – her er hva jeg faktisk tok med meg fra hvert fag.</p>
+
+      <div class="filters" role="group" aria-label="Filtrer fag">
+        <button class="filter active" data-filter="alle">Alle</button>
+        <button class="filter" data-filter="kategori-a">[Kategori A]</button>
+        <button class="filter" data-filter="kategori-b">[Kategori B]</button>
+        <button class="filter" data-filter="kategori-c">[Kategori C]</button>
+      </div>
+
+      <div class="cards">
+        <!-- Kopier en <article> per fag. data-kategori styrer filtrering. -->
+        <article class="card" data-kategori="kategori-a">
+          <p class="card-meta">[Emnekode] · [Semester]</p>
+          <h3>[Fagnavn 1]</h3>
+          <p>[Hva handlet faget om, i én setning?]</p>
+          <p class="card-takeaway"><strong>Jeg lærte:</strong> [Konkret ferdighet eller innsikt]</p>
+        </article>
+        <article class="card" data-kategori="kategori-a">
+          <p class="card-meta">[Emnekode] · [Semester]</p>
+          <h3>[Fagnavn 2]</h3>
+          <p>[Hva handlet faget om, i én setning?]</p>
+          <p class="card-takeaway"><strong>Jeg lærte:</strong> [Konkret ferdighet eller innsikt]</p>
+        </article>
+        <article class="card" data-kategori="kategori-b">
+          <p class="card-meta">[Emnekode] · [Semester]</p>
+          <h3>[Fagnavn 3]</h3>
+          <p>[Hva handlet faget om, i én setning?]</p>
+          <p class="card-takeaway"><strong>Jeg lærte:</strong> [Konkret ferdighet eller innsikt]</p>
+        </article>
+        <article class="card" data-kategori="kategori-b">
+          <p class="card-meta">[Emnekode] · [Semester]</p>
+          <h3>[Fagnavn 4]</h3>
+          <p>[Hva handlet faget om, i én setning?]</p>
+          <p class="card-takeaway"><strong>Jeg lærte:</strong> [Konkret ferdighet eller innsikt]</p>
+        </article>
+        <article class="card" data-kategori="kategori-c">
+          <p class="card-meta">[Emnekode] · [Semester]</p>
+          <h3>[Fagnavn 5]</h3>
+          <p>[Hva handlet faget om, i én setning?]</p>
+          <p class="card-takeaway"><strong>Jeg lærte:</strong> [Konkret ferdighet eller innsikt]</p>
+        </article>
+        <article class="card" data-kategori="kategori-c">
+          <p class="card-meta">[Emnekode] · [Semester]</p>
+          <h3>[Fagnavn 6]</h3>
+          <p>[Hva handlet faget om, i én setning?]</p>
+          <p class="card-takeaway"><strong>Jeg lærte:</strong> [Konkret ferdighet eller innsikt]</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BIDRAG ============ -->
+    <section id="bidrag" class="section reveal">
+      <h2 class="section-title"><span>03</span> Hva jeg kan bidra med</h2>
+      <p class="section-lead">Kort fortalt: dette får dere hvis dere ansetter meg.</p>
+
+      <div class="contrib">
+        <div class="contrib-item">
+          <div class="contrib-num">1</div>
+          <h3>[Styrke 1, f.eks. «Analytisk blikk»]</h3>
+          <p>[Forklar styrken og gi et konkret eksempel – fra et fag, prosjekt eller deltidsjobb.]</p>
+        </div>
+        <div class="contrib-item">
+          <div class="contrib-num">2</div>
+          <h3>[Styrke 2, f.eks. «God til å samarbeide»]</h3>
+          <p>[Forklar styrken og gi et konkret eksempel.]</p>
+        </div>
+        <div class="contrib-item">
+          <div class="contrib-num">3</div>
+          <h3>[Styrke 3, f.eks. «Lærer raskt»]</h3>
+          <p>[Forklar styrken og gi et konkret eksempel.]</p>
+        </div>
+      </div>
+
+      <div class="skills">
+        <h3>Verktøy og ferdigheter</h3>
+        <ul class="tags">
+          <li>[Ferdighet]</li>
+          <li>[Verktøy]</li>
+          <li>[Programvare]</li>
+          <li>[Metode]</li>
+          <li>[Språk]</li>
+        </ul>
+      </div>
+
+      <blockquote class="quote">
+        «[Et sitat fra en referanse, foreleser eller tidligere leder – eller din egen arbeidsfilosofi.]»
+        <cite>— [Navn, rolle]</cite>
+      </blockquote>
+    </section>
+
+    <!-- ============ KONTAKT ============ -->
+    <section id="kontakt" class="section contact reveal">
+      <h2>Skal vi ta en prat?</h2>
+      <p>Jeg vil gjerne høre fra dere – enten dere har en ledig stilling eller bare er nysgjerrige.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:[din@epost.no]">Send e-post</a>
+        <a class="btn btn-ghost" href="[https://linkedin.com/in/ditt-navn]" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="cv.pdf" target="_blank" rel="noopener">Last ned CV</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> [Ditt navn]</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
