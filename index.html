@@ -7,13 +7,13 @@
   <meta name="description" content="Natasja Kaplon: design, teknologi og kommunikasjon. En åpen søknad om hvem jeg er, hva jeg har lært og hva jeg kan bidra med.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <nav class="nav">
-    <a href="#top" class="nav-logo">NK</a>
+    <a href="#top" class="nav-logo">Home</a>
     <ul>
       <li><a href="#om-meg">Om meg</a></li>
       <li><a href="#fag">Fag</a></li>
@@ -24,12 +24,22 @@
 
   <!-- ============ HERO ============ -->
   <header class="hero" id="top">
-    <p class="eyebrow">Åpen søknad</p>
-    <h1>Hei, jeg er <span class="accent">Natasja</span>.</h1>
-    <p class="hero-lead">
-      Jeg kombinerer design, teknologi og kommunikasjon – og ser etter en arbeidsplass der jeg kan
-      <span class="rotator" data-words='["skape gode brukeropplevelser","bygge nettsider som virker","fortelle historier som treffer","lære hver dag"]'>skape gode brukeropplevelser</span>.
-    </p>
+    <div class="hero-meta">
+      <p class="meta">HIØ.<br>EST. 2024</p>
+      <p class="hero-blurb">En åpen søknad fra en student i skjæringspunktet mellom design, teknologi og kommunikasjon. Ikke en vanlig søknad – men en side du kan bla deg gjennom.</p>
+    </div>
+    <h1 class="hero-title">
+      <span class="line">Natasja</span>
+      <span class="script hero-script">Åpen søknad</span>
+      <span class="line line-right">Kaplon</span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="meta">Design<br>Teknologi<br>Kommunikasjon</p>
+      <p class="hero-lead">
+        Jeg ser etter en arbeidsplass der jeg kan
+        <span class="rotator" data-words='["skape gode brukeropplevelser","bygge nettsider som virker","fortelle historier som treffer","lære hver dag"]'>skape gode brukeropplevelser</span>.
+      </p>
+    </div>
     <div class="hero-actions">
       <a href="#bidrag" class="btn btn-primary">Hva kan jeg bidra med?</a>
       <a href="#kontakt" class="btn btn-ghost">Ta kontakt</a>
@@ -40,7 +50,7 @@
 
     <!-- ============ OM MEG ============ -->
     <section id="om-meg" class="section reveal">
-      <h2 class="section-title"><span>01</span> Om meg</h2>
+      <h2 class="section-title"><span class="num">01</span> Om meg <span class="script">hvem er jeg</span></h2>
       <div class="about">
         <div class="about-photo" aria-hidden="true">
           <!-- Bytt ut med: <img src="bilde.jpg" alt="Portrett av Natasja Kaplon"> -->
@@ -67,7 +77,7 @@
 
     <!-- ============ FAG ============ -->
     <section id="fag" class="section reveal">
-      <h2 class="section-title"><span>02</span> Fagene jeg har hatt</h2>
+      <h2 class="section-title"><span class="num">02</span> Fagene <span class="script">jeg har hatt</span></h2>
       <p class="section-lead">Trykk på en kategori for å filtrere.</p>
 
       <div class="filters" role="group" aria-label="Filtrer fag">
@@ -163,7 +173,7 @@
 
     <!-- ============ BIDRAG ============ -->
     <section id="bidrag" class="section reveal">
-      <h2 class="section-title"><span>03</span> Hva jeg kan bidra med</h2>
+      <h2 class="section-title"><span class="num">03</span> Bidrag <span class="script">hva jeg kan gi</span></h2>
       <p class="section-lead">Kort fortalt: dette får dere hvis dere ansetter meg.</p>
 
       <div class="contrib">
@@ -208,7 +218,7 @@
 
     <!-- ============ KONTAKT ============ -->
     <section id="kontakt" class="section contact reveal">
-      <h2>Skal vi ta en prat?</h2>
+      <h2>Skal vi ta <br>en prat? <span class="script">hilsen Natasja</span></h2>
       <p>Jeg vil gjerne høre fra dere – enten dere har en ledig stilling eller bare er nysgjerrige.</p>
       <div class="contact-links">
         <a class="btn btn-primary" href="mailto:[din@epost.no]">Send e-post</a>
