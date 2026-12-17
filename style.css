@@ -192,3 +192,12 @@ a { color: inherit; }
 @media (max-width: 760px) { .work { grid-template-columns: 1fr; gap: 1.5rem; } }
 .work-tools { font-size: 0.9rem; }
 .work-tools strong { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* Kvadratiske bilder (annonser) og speilvendt rekkefølge */
+.work-square { grid-template-columns: 2fr 1fr; }
+.work-square img { aspect-ratio: 1 / 1; }
+.work-square .work-main { grid-column: 1; grid-row: 1 / span 2; height: 100%; }
+@media (min-width: 761px) {
+  .work-reverse { grid-template-columns: 1fr 1.25fr; }
+  .work-reverse .work-images { order: 2; }
+}
