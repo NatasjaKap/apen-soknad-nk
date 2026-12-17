@@ -190,3 +190,5 @@ a { color: inherit; }
 .work-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.6rem; }
 .work-tags li { border: 1.5px solid var(--pink); padding: 0.25rem 0.65rem; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
 @media (max-width: 760px) { .work { grid-template-columns: 1fr; gap: 1.5rem; } }
+.work-tools { font-size: 0.9rem; }
+.work-tools strong { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; }
