@@ -201,3 +201,21 @@ a { color: inherit; }
   .work-reverse { grid-template-columns: 1fr 1.25fr; }
   .work-reverse .work-images { order: 2; }
 }
+
+/* Bred variant: tekst over, mobilskjermer og landingsside under */
+.work-wide { display: block; }
+.work-wide .work-text h3 { margin-bottom: 2.2rem; }
+.work-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.work-note { font-size: 0.8rem; color: var(--muted); font-style: italic; }
+.phones { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.8rem; margin: 1rem 0 2.5rem; }
+.phones img { width: 100%; display: block; aspect-ratio: 9 / 19.5; object-fit: cover; border: 1.5px solid var(--mocha); border-radius: 14px; transition: transform 0.3s; }
+.phones img:hover { transform: translateY(-6px) rotate(-1deg); }
+.landing { display: grid; grid-template-columns: 1.6fr 1fr; gap: 2.5rem; align-items: center; }
+.landing img { width: 100%; display: block; border: 1.5px solid var(--mocha); transition: transform 0.3s; }
+.landing a:hover img { transform: scale(1.015); }
+.landing p { margin-bottom: 1.2rem; }
+@media (max-width: 760px) {
+  .work-cols, .landing { grid-template-columns: 1fr; gap: 1rem; }
+  .phones { grid-template-columns: repeat(6, 42%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.6rem; }
+  .phones img { scroll-snap-align: start; }
+}
