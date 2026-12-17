@@ -176,3 +176,17 @@ a { color: inherit; }
   .contrib { grid-template-columns: 1fr; }
   .section-title .script { right: 0; }
 }
+
+/* ====== Arbeider ====== */
+.work { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; align-items: center; padding: 2.5rem 0; border-top: 1.5px solid var(--mocha); }
+.work + .work { margin-top: 1rem; }
+.work-images { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; text-decoration: none; }
+.work-images img { width: 100%; display: block; aspect-ratio: 1.414 / 1; object-fit: cover; border: 1.5px solid var(--mocha); transition: transform 0.3s; }
+.work-images .work-main { grid-column: 1 / -1; }
+.work-images:hover img { transform: scale(1.015); }
+.work-text h3 { position: relative; font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 0.3rem 0 1.8rem; }
+.work-text h3 .script { position: absolute; left: 35%; bottom: -1.6rem; font-size: clamp(2rem, 4vw, 3rem); transform: rotate(-6deg); white-space: nowrap; }
+.work-text p { margin-bottom: 1.2rem; }
+.work-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.6rem; }
+.work-tags li { border: 1.5px solid var(--pink); padding: 0.25rem 0.65rem; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+@media (max-width: 760px) { .work { grid-template-columns: 1fr; gap: 1.5rem; } }
