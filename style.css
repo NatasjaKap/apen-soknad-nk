@@ -219,3 +219,5 @@ a { color: inherit; }
   .phones { grid-template-columns: repeat(6, 42%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.6rem; }
   .phones img { scroll-snap-align: start; }
 }
+.work-wide .work-text h3 { display: inline-block; padding-right: 2rem; }
+.work-wide .work-text h3 .script { left: 40%; }
